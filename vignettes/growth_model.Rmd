@@ -84,7 +84,7 @@ The functions determining the model need to be written in C++. Some example mode
 // [[Rcpp::export]]
 arma::vec T_fn(const unsigned int t, const arma::vec& alpha, const arma::vec& theta, 
   const arma::vec& known_params, const arma::mat& known_tv_params) {
-  
+  // alpha(0) = r', alpha(1) = p
   double dT = known_params(0);
   double K = known_params(1);
   

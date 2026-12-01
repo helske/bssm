@@ -1,3 +1,7 @@
+bssm 2.0.4 (Release date: 2026-12-04)
+=====================================
+   * Changed deprecated `.Dim` and `.Dimnames` to `dim` and `dimnames` in tests.
+
 bssm 2.0.3 (Release date: 2025-09-24)
 =====================================
    * Syntax changes in C++ for finite value checks due to changes in Armadillo.

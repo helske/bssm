@@ -53,6 +53,7 @@ arma::mat R_fn(const unsigned int t, const arma::vec& alpha, const arma::vec& th
 // [[Rcpp::export]]
 arma::vec Z_fn(const unsigned int t, const arma::vec& alpha, const arma::vec& theta, 
   const arma::vec& known_params, const arma::mat& known_tv_params) {
+  // alpha(0) = r', alpha(1) = p, y_t = p_t + e_t
   arma::vec tmp(1);
   tmp(0) = alpha(1);
   return tmp;
@@ -71,7 +72,7 @@ arma::mat Z_gn(const unsigned int t, const arma::vec& alpha, const arma::vec& th
 // [[Rcpp::export]]
 arma::vec T_fn(const unsigned int t, const arma::vec& alpha, const arma::vec& theta, 
   const arma::vec& known_params, const arma::mat& known_tv_params) {
-  
+  // alpha(0) = r', alpha(1) = p
   double dT = known_params(0);
   double K = known_params(1);
   

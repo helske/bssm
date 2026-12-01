@@ -42,10 +42,10 @@ test_that("results for multivariate Gaussian model are comparable to KFAS", {
   diag(kfas_model$P1) <- 50
   diag(kfas_model$P1inf) <- 0
   kfas_model$H <- structure(c(0.00544500509177812, 0.00437558178720609,
-    0.00437558178720609, 0.00885692410165593), .Dim = c(2L, 2L, 1L))
+    0.00437558178720609, 0.00885692410165593), dim = c(2L, 2L, 1L))
   kfas_model$R <- structure(c(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.0152150188066314, 0.0144897116711475
-  ), .Dim = c(29L, 1L, 1L), .Dimnames = list(c("log(PetrolPrice).front",
+  ), dim = c(29L, 1L, 1L), dimnames = list(c("log(PetrolPrice).front",
     "log(kms).front", "log(PetrolPrice).rear", "log(kms).rear", "law.front",
     "sea_trig1.front", "sea_trig*1.front", "sea_trig2.front",
     "sea_trig*2.front", "sea_trig3.front", "sea_trig*3.front",
